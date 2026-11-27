@@ -23,3 +23,6 @@ target_link_libraries(api_fuzzer PRIVATE heif)
 
 add_executable(sequence_fuzzer sequence_fuzzer.cc)
 target_link_libraries(sequence_fuzzer PRIVATE heif)
+
+add_executable(item_properties_fuzzer item_properties_fuzzer.cc)
+target_link_libraries(item_properties_fuzzer PRIVATE heif)
